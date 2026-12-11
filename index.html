@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VeloPay — Payment Gateway Monitor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <main class="shell">
+    <header class="topbar">
+      <div class="topbar-row">
+        <span class="badge">
+          <span class="pulse-dot"></span>
+          10ALYTICS DEVOPS · WEEK 5 LIVE LAB
+        </span>
+        <span class="version-pill" id="version-pill">v1.0.0</span>
+      </div>
+      <h1>VeloPay <span class="accent">Gateway</span></h1>
+      <p class="subtitle">Real-time fintech payment engine protected by Git &amp; GitHub workflows.</p>
+    </header>
+
+    <section class="stats-grid">
+      <article class="card metric-card">
+        <span class="label">Environment</span>
+        <strong id="env-name" class="metric-value">Production (main)</strong>
+        <span class="metric-sub status-ok">● All Systems Operational</span>
+      </article>
+      <article class="card metric-card highlight">
+        <span class="label">Max Transfer Limit</span>
+        <strong id="limit-display" class="metric-value">₦500,000</strong>
+        <span class="metric-sub">Per instant payout</span>
+      </article>
+      <article class="card metric-card">
+        <span class="label">Processed Today</span>
+        <strong id="tx-count" class="metric-value">3</strong>
+        <span class="metric-sub">Verified transactions</span>
+      </article>
+    </section>
+
+    <section class="card actions-card">
+      <div class="actions-header">
+        <div>
+          <h2>Simulate Instant Payout</h2>
+          <p>Trigger a live test transfer through VeloPay's settlement validator.</p>
+        </div>
+        <button id="pay-btn" type="button">
+          <span>⚡</span> Send ₦25,000 Payout
+        </button>
+      </div>
+
+      <div class="terminal-box">
+        <div class="terminal-bar">
+          <span class="dot red"></span>
+          <span class="dot amber"></span>
+          <span class="dot green"></span>
+          <span class="terminal-title">velopay-gateway :: live-settlement-stream</span>
+        </div>
+        <ul id="tx-log" class="log-list">
+          <li><span class="tag-ok">[OK]</span> TX-1001 · ₦45,000 · Settled via main</li>
+          <li><span class="tag-ok">[OK]</span> TX-1002 · ₦120,000 · Settled via main</li>
+          <li><span class="tag-ok">[OK]</span> TX-1003 · ₦18,500 · Settled via main</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Maintained by <strong>VeloPay Engineering</strong> · Branch safely, review &amp; merge via Pull Request.</p>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
